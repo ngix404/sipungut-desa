@@ -1,0 +1,8 @@
+
+{
+  "name": "SIPUNGUT - Desa Kemlakagede",
+  "description": "Sistem Pungutan PBB digital untuk koordinasi antara Kolektor, Koordinator (Wahid Hasyim), dan Kuwu (Rusli) di Desa Kemlakagede.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
